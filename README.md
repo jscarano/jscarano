@@ -1,32 +1,46 @@
-### Welcome to Joe Scarano's GutHub page.👋
+# Hi, I'm Joe Scarano 👋
 
-### Connect with me:
+Welcome to my GitHub profile! I build web applications across the frontend and backend with modern JavaScript frameworks, Node.js, and SQL.
 
-<img align="left" alt="codeSTACKr | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />[linkedin]
+## Connect
 
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josephscarano/)
 
-<br />
+## Tech Stack
 
-### Languages and Tools:
+**Frontend**
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="Sass" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sass/sass.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Angular" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/angular/angular.png" />
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
-<br />
-<br />
+**Backend & Data**
 
-[![Joe Scarano's github stats](https://github-readme-stats.vercel.app/api?username=jscarano&count_private=true&show_icons=true)]
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Azure](https://custom-icon-badges.demolab.com/badge/Azure-0078D4?style=for-the-badge&logo=azure&logoColor=white)
+![Azure Functions](https://custom-icon-badges.demolab.com/badge/Azure%20Functions-0062AD?style=for-the-badge&logo=azure&logoColor=white)
+![Azure Logic Apps](https://custom-icon-badges.demolab.com/badge/Azure%20Logic%20Apps-0078D4?style=for-the-badge&logo=azure&logoColor=white)
+![Cosmos DB](https://custom-icon-badges.demolab.com/badge/Cosmos%20DB-0078D4?style=for-the-badge&logo=azure&logoColor=white)
+![AWS](https://custom-icon-badges.demolab.com/badge/AWS-232F3E?style=for-the-badge&logo=aws&logoColor=white)
+![AWS Lambda](https://custom-icon-badges.demolab.com/badge/AWS%20Lambda-FF9900?style=for-the-badge&logo=aws&logoColor=white)
+![AWS State Machines](https://custom-icon-badges.demolab.com/badge/AWS%20State%20Machines-E7157B?style=for-the-badge&logo=aws&logoColor=white)
+![Amazon DynamoDB](https://custom-icon-badges.demolab.com/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=aws&logoColor=white)
 
+**Tools**
 
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://custom-icon-badges.demolab.com/badge/VS%20Code-007ACC?style=for-the-badge&logo=vsc&logoColor=white)
 
+## GitHub Stats
 
-[linkedin]: https://www.linkedin.com/in/josephscarano/
+<p align="left">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jscarano&theme=transparent" alt="Joe Scarano's GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jscarano&theme=transparent" alt="Joe Scarano's top languages" />
+</p>
+
+![Joe Scarano's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jscarano&theme=github-compact&hide_border=true&bg_color=00000000)
